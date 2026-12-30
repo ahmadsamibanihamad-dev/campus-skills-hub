@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Skills Hub: a peer skill-exchange website where university students offer and book learning sessions.">
+  <title>Campus Skills Hub | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+  <!-- skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and nav, same on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Skills Hub
+      </a>
+      <nav aria-label="Main">
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Learn from students. Teach what you know.</h1>
+          <p class="lead">Campus Skills Hub connects students who need help in a course or a skill with students who can teach it, for free, for Skill Credits or for a small fee.</p>
+          <div class="hero-actions">
+            <a class="btn" href="browse.html">Find a provider</a>
+            <a class="btn btn-outline" href="contact.html?reason=provider">Become a provider</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.svg" alt="Two students studying together at a table with a laptop and a book" width="520" height="340">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Browse</strong> providers and filter by category, day, time, mode and payment type.</li>
+          <li><strong>Compare</strong> them using the Smart Match score shown on every card.</li>
+          <li><strong>Check</strong> the provider profile and weekly availability table.</li>
+          <li><strong>Request</strong> a session, see the cost before you book and get a confirmation.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Browse by category</h2>
+        <!-- categories, each one opens browse with that category -->
+        <ul class="grid grid-5">
+          <li><a class="category-card" href="browse.html?category=tutoring"><img src="images/icon-tutoring.svg" alt="" width="40" height="40"> Tutoring</a></li>
+          <li><a class="category-card" href="browse.html?category=languages"><img src="images/icon-languages.svg" alt="" width="40" height="40"> Languages</a></li>
+          <li><a class="category-card" href="browse.html?category=design"><img src="images/icon-design.svg" alt="" width="40" height="40"> Design</a></li>
+          <li><a class="category-card" href="browse.html?category=photography"><img src="images/icon-photography.svg" alt="" width="40" height="40"> Photography</a></li>
+          <li><a class="category-card" href="browse.html?category=cv"><img src="images/icon-cv.svg" alt="" width="40" height="40"> CV support</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Featured providers</h2>
+        <!-- top 3 providers, filled by js/home.js -->
+        <ul class="grid grid-3" id="featured-list"></ul>
+        <noscript><p>Turn on JavaScript to see the featured providers.</p></noscript>
+        <p><a href="browse.html">See all providers</a></p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>What makes it different</h2>
+        <ul class="grid grid-3">
+          <li class="card">
+            <h3>Smart Match score</h3>
+            <p>Every provider gets a score out of 100 for your course, time, mode and budget, so the best option is at the top.</p>
+          </li>
+          <li class="card">
+            <h3>Skill Credits</h3>
+            <p>Teach for one hour and earn one credit. Spend it to learn something else for one hour. No money needed.</p>
+          </li>
+          <li class="card">
+            <h3>Integrity Guard</h3>
+            <p>Sessions are for learning only. Every request needs a learning goal and an integrity pledge. <a href="about.html#integrity">Read the policy</a>.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Campus Skills Hub</strong> is a BIT381 student project at Yarmouk University.</p>
+        <p>All providers, prices and reviews are fictional. Forms are simulations: no data is sent.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

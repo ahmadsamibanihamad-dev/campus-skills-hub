@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Campus Skills Hub: how Skill Credits work, the academic integrity policy and frequently asked questions.">
+  <title>Campus Skills Hub | About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and nav, same on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Skills Hub
+      </a>
+      <nav aria-label="Main">
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="page-title">
+      <h1>About Campus Skills Hub</h1>
+      <p class="lead">A peer skill-exchange website made by students, for students.</p>
+    </div>
+
+    <section class="section">
+      <h2>Why we built it</h2>
+      <p>Private tutoring is expensive, and it is hard to know who is good before paying. At the same time, many students are strong in a course or a skill and are happy to help. Campus Skills Hub puts both groups in one place so that help is easy to find, affordable and honest.</p>
+    </section>
+
+    <section class="section">
+      <h2>How Skill Credits work</h2>
+      <ol class="steps">
+        <li>Every new user starts with 2 free Skill Credits.</li>
+        <li>Teach another student for one hour and earn 1 credit.</li>
+        <li>Spend 1 credit to learn something for one hour.</li>
+        <li>Providers also receive volunteer hours for their CV.</li>
+      </ol>
+
+      <div class="table-wrap">
+        <table>
+          <caption>The three types of service</caption>
+          <thead>
+            <tr>
+              <th scope="col">Type</th>
+              <th scope="col">Cost to the learner</th>
+              <th scope="col">Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Free volunteer help</th>
+              <td>Nothing</td>
+              <td>CV review</td>
+            </tr>
+            <tr>
+              <th scope="row">Credit exchange</th>
+              <td>1 Skill Credit per hour</td>
+              <td>English conversation practice</td>
+            </tr>
+            <tr>
+              <th scope="row">Paid session</th>
+              <td>2 to 5 JOD per hour</td>
+              <td>Calculus tutoring</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">Credits and payments are simulated in this project. No real balance or payment exists.</p>
+    </section>
+
+    <!-- other pages link here with #integrity -->
+    <section class="section" id="integrity">
+      <h2>Academic integrity policy</h2>
+      <p>Tutoring on this site must support learning. It must never complete assessed work for another student.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Allowed</h3>
+          <ul>
+            <li>Explaining concepts and course material</li>
+            <li>Solving practice examples together</li>
+            <li>Reviewing before exams</li>
+            <li>Giving feedback on work the learner did alone</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Not allowed</h3>
+          <ul>
+            <li>Solving graded assignments or projects for someone</li>
+            <li>Writing reports or essays for someone else</li>
+            <li>Any help during an exam or quiz</li>
+            <li>Sharing answers to assessed work</li>
+          </ul>
+        </div>
+      </div>
+      <p>Every request needs a learning goal and an integrity pledge. Requests that ask for graded work, for example "do my assignment", are stopped.</p>
+    </section>
+
+    <section class="section">
+      <h2>Frequently asked questions</h2>
+      <!-- FAQ, opens and closes without js -->
+      <details>
+        <summary>Is Campus Skills Hub a real service?</summary>
+        <p>Not yet. It is a course project that uses fictional providers and simulated bookings.</p>
+      </details>
+      <details>
+        <summary>How is the Smart Match score calculated?</summary>
+        <p>Each provider gets up to 40 points for the course or skill, 30 for the time, 15 for the mode and 15 for the budget. The total is shown as a percentage on each card.</p>
+      </details>
+      <details>
+        <summary>What is a Study Circle?</summary>
+        <p>A group of 2 to 5 students who book one session together and divide the cost equally.</p>
+      </details>
+      <details>
+        <summary>How do I become a provider?</summary>
+        <p>Fill in the <a href="contact.html?reason=provider">provider form</a> on the Contact page.</p>
+      </details>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Campus Skills Hub</strong> is a BIT381 student project at Yarmouk University.</p>
+        <p>All providers, prices and reviews are fictional. Forms are simulations: no data is sent.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

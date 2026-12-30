@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Campus Skills Hub or send a request to become a provider.">
+  <title>Campus Skills Hub | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <!-- skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and nav, same on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Skills Hub
+      </a>
+      <nav aria-label="Main">
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="page-title">
+      <h1>Contact us or become a provider</h1>
+      <p class="lead">Ask a question, report a problem or offer a skill to other students.</p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <!-- contact form, nothing is sent -->
+        <form class="form-card" id="contact-form" aria-labelledby="contact-form-title" novalidate>
+          <h2 id="contact-form-title">Send us a message</h2>
+
+          <div class="field">
+            <label for="contact-name">Full name</label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" aria-describedby="contact-name-error" required>
+            <p class="error" id="contact-name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" aria-describedby="contact-email-error" required>
+            <p class="error" id="contact-email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="reason">I want to</label>
+            <select id="reason" name="reason" aria-describedby="reason-error" required>
+              <option value="">Choose one</option>
+              <option value="question">Ask a question</option>
+              <option value="provider">Become a provider</option>
+              <option value="problem">Report a problem</option>
+            </select>
+            <p class="error" id="reason-error" aria-live="polite"></p>
+          </div>
+
+          <!-- only for "become a provider" -->
+          <fieldset id="provider-fields" hidden>
+            <legend>For new providers</legend>
+            <div class="field">
+              <label for="skill">Skill or course you can teach</label>
+              <input type="text" id="skill" name="skill" aria-describedby="skill-hint skill-error">
+              <span class="hint" id="skill-hint">For example: Calculus 2, English conversation or photo editing.</span>
+              <p class="error" id="skill-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="offer">How do you want to offer it?</label>
+              <select id="offer" name="offer" aria-describedby="offer-error">
+                <option value="">Choose one</option>
+                <option value="free">Free volunteer help</option>
+                <option value="credits">Skill Credits</option>
+                <option value="paid">Paid (2 to 5 JOD per hour)</option>
+              </select>
+              <p class="error" id="offer-error" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
+            <p class="error" id="message-error" aria-live="polite"></p>
+          </div>
+
+          <button class="btn" type="submit">Send message (simulation)</button>
+          <p class="error form-status" id="contact-status" role="alert"></p>
+        </form>
+
+        <!-- success message -->
+        <section class="confirmation" id="contact-success" aria-labelledby="success-title" tabindex="-1" hidden>
+          <h2 id="success-title">Message recorded</h2>
+          <p id="success-text"></p>
+          <p><strong>Simulation: no data is sent.</strong></p>
+          <button class="btn btn-outline" type="button" id="new-message">Write another message</button>
+        </section>
+      </div>
+
+      <aside class="card" aria-labelledby="info-title">
+        <h2 id="info-title">Other ways to reach us</h2>
+        <p class="muted">These contact details are fictional.</p>
+        <ul>
+          <li>Email: skills-hub@example.edu</li>
+          <li>Office: Student Activities Building, Room 12</li>
+          <li>Hours: Sunday to Thursday, 10:00 to 14:00</li>
+        </ul>
+        <h3>Before you apply as a provider</h3>
+        <ol>
+          <li>Read the <a href="about.html#integrity">integrity policy</a>.</li>
+          <li>Choose one skill or course to start with.</li>
+          <li>Decide when you are free each week.</li>
+        </ol>
+      </aside>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Campus Skills Hub</strong> is a BIT381 student project at Yarmouk University.</p>
+        <p>All providers, prices and reviews are fictional. Forms are simulations: no data is sent.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

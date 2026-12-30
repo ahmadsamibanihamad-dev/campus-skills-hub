@@ -1,0 +1,65 @@
+Campus Skills Hub - revision history
+Team Anonymous, Section 3, BIT381
+
+r1  16 Dec 2026  M2 prototype: six linked HTML pages, css/style.css,
+                 13 SVG images. No JavaScript.
+
+r2  16 Dec 2026  Data and Browse.
+                 Added js/data.js (14 providers, days, time slots)
+                 and 8 new avatars. Added js/main.js (card builder,
+                 text helpers). Home shows the three best-rated
+                 providers (js/home.js). Browse filters, search,
+                 Smart Match score, sorting, result count and empty
+                 message (js/browse.js). Static cards removed from
+                 index.html and browse.html.
+
+r3  16 Dec 2026  Details.
+                 details.html is filled from the id in the link
+                 (js/details.js). Message for a missing or unknown
+                 id. Saturday added to the availability table.
+
+r4  16 Dec 2026  Request.
+                 Live cost estimate, validation of every field,
+                 availability and booked-time checks, Integrity
+                 Guard, simulated confirmation with a reference
+                 number (js/request.js). Messages appear under the
+                 fields.
+
+r5  16 Dec 2026  Contact, menu and saved providers.
+                 Contact form validation and success message
+                 (js/contact.js). Menu button below 768 px. Save
+                 button on cards using localStorage. New rules at
+                 the end of css/style.css.
+
+r6  16 Dec 2026  Fixes after the first test round (T11).
+                 The first click on Send could be lost when a
+                 message under a field disappeared at the moment of
+                 clicking and the button moved. One line is now
+                 reserved for every message (css/style.css) and an
+                 invalid field is re-checked while typing
+                 (watchField in js/main.js). Tests T01 to T17 all
+                 passed after the fix.
+
+r7  19 Dec 2026  Clean-up.
+                 Comments removed from the HTML, CSS and JavaScript
+                 files. No change in behaviour. Tests T01 to T17
+                 repeated on the cleaned files: all passed.
+
+r8  30 Dec 2026  Final checks for M4.
+                 details.html and request.html now hold one h1
+                 each: the "not found" message is built by
+                 js/details.js, and request.html has one heading
+                 above both states. Escape closes the phone menu
+                 and returns focus to the Menu button (js/main.js).
+                 The Integrity Guard now reacts while the goal is
+                 typed (js/request.js). Before, the policy box
+                 appeared when the user left the field, which moved
+                 the pledge checkbox and lost the click on it.
+                 Accessibility scan (axe-core 4.14) on 19 page
+                 states: no violations. Core workflow completed
+                 with the keyboard only. Tests T01 to T17 repeated:
+                 all passed.
+
+r9  30 Dec 2026  Short comments added to the HTML, CSS and JavaScript
+                 files. No change in behaviour. Tests repeated:
+                 all passed.

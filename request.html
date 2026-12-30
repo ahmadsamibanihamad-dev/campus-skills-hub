@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a learning session on Campus Skills Hub and see the cost before you book.">
+  <title>Campus Skills Hub | Request a session</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/request.js" defer></script>
+</head>
+<body>
+  <!-- skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and nav, same on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Skills Hub
+      </a>
+      <nav aria-label="Main">
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <noscript><p>Turn on JavaScript to request a session.</p></noscript>
+
+    <div class="page-title">
+      <p><a id="back-link" href="browse.html">Back to all providers</a></p>
+      <h1 id="request-title">Request a session</h1>
+      <p class="lead" id="request-lead"></p>
+    </div>
+
+    <!-- shows if the page is opened without a provider -->
+    <section class="card" id="no-provider" hidden>
+      <p>Open a provider profile and select "Request a session".</p>
+      <p><a class="btn" href="browse.html">Browse providers</a></p>
+    </section>
+
+    <div id="request-content" hidden>
+      <div class="two-col">
+        <div>
+          <!-- booking form. novalidate = we show our own messages under the fields -->
+          <form class="form-card" id="booking-form" aria-labelledby="form-title" novalidate>
+            <h2 id="form-title">Booking form</h2>
+
+            <fieldset>
+              <legend>1. Your details</legend>
+              <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error" required>
+                <p class="error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="email">University email</label>
+                  <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint email-error" required>
+                  <span class="hint" id="email-hint">For example name@university.edu.jo</span>
+                  <p class="error" id="email-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="student-id">Student ID</label>
+                  <input type="text" id="student-id" name="studentId" inputmode="numeric" aria-describedby="id-hint student-id-error" required>
+                  <span class="hint" id="id-hint">10 digits, numbers only.</span>
+                  <p class="error" id="student-id-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>2. Session</legend>
+              <div class="field-row">
+                <div class="field">
+                  <label for="date">Date</label>
+                  <input type="date" id="date" name="date" aria-describedby="date-hint date-error" required>
+                  <span class="hint" id="date-hint">Today or later, up to 30 days ahead.</span>
+                  <p class="error" id="date-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="time">Start time</label>
+                  <select id="time" name="time" aria-describedby="time-error" required>
+                    <option value="">Choose a time</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="11:00">11:00</option>
+                    <option value="16:00">16:00</option>
+                    <option value="17:00">17:00</option>
+                    <option value="18:00">18:00</option>
+                    <option value="19:00">19:00</option>
+                  </select>
+                  <p class="error" id="time-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="duration">Duration</label>
+                  <select id="duration" name="duration">
+                    <option value="30">30 minutes</option>
+                    <option value="60" selected>60 minutes</option>
+                    <option value="90">90 minutes</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="sessions">Number of sessions</label>
+                  <input type="number" id="sessions" name="sessions" min="1" max="10" value="1" aria-describedby="sessions-hint sessions-error">
+                  <span class="hint" id="sessions-hint">4 sessions or more get a 10% discount.</span>
+                  <p class="error" id="sessions-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="group">Study Circle size</label>
+                  <input type="number" id="group" name="group" min="1" max="5" value="1" aria-describedby="group-hint group-error">
+                  <span class="hint" id="group-hint">1 to 5 students share the cost.</span>
+                  <p class="error" id="group-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="mode">Mode</label>
+                  <select id="mode" name="mode"></select>
+                </div>
+              </div>
+              <p><strong>Pay with</strong></p>
+              <div id="payment-options"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend>3. Learning contract</legend>
+              <div class="field">
+                <label for="goal">What do you want to learn?</label>
+                <textarea id="goal" name="goal" rows="4" aria-describedby="goal-hint goal-error" required></textarea>
+                <span class="hint" id="goal-hint">At least 20 characters. Describe what you want to understand, not work you want done for you.</span>
+                <p class="error" id="goal-error" aria-live="polite"></p>
+              </div>
+
+              <!-- shows when the goal asks for graded work -->
+              <div class="card policy-box" id="integrity-box" hidden>
+                <h3>Sessions are for learning only</h3>
+                <p>A provider can explain concepts, solve practice examples with you and give feedback on your own work. A provider cannot complete graded assignments, reports, projects, quizzes or exams for you.</p>
+                <p><a href="about.html#integrity">Read the full integrity policy</a></p>
+              </div>
+
+              <label class="choice" for="pledge">
+                <input type="checkbox" id="pledge" name="pledge" aria-describedby="pledge-error" required>
+                I understand that sessions are for learning only and that the provider will not complete graded work for me.
+              </label>
+              <p class="error" id="pledge-error" aria-live="polite"></p>
+            </fieldset>
+
+            <button class="btn" type="submit">Send request (simulation)</button>
+            <p class="error form-status" id="form-status" role="alert"></p>
+          </form>
+
+          <!-- shows after a valid request -->
+          <section class="confirmation" id="confirmation" aria-labelledby="confirm-title" tabindex="-1" hidden>
+            <h2 id="confirm-title">Request recorded</h2>
+            <p><strong>Reference number:</strong> <span id="confirm-reference"></span></p>
+            <ul id="confirm-summary"></ul>
+            <p><strong>Simulation: no data is sent.</strong></p>
+            <button class="btn btn-outline" type="button" id="new-request">Make another request</button>
+          </section>
+        </div>
+
+        <!-- cost box, updated by js/request.js -->
+        <aside class="card estimate" aria-labelledby="estimate-title">
+          <h2 id="estimate-title">Cost estimate</h2>
+          <dl aria-live="polite">
+            <dt>Hourly price</dt>
+            <dd id="est-rate">-</dd>
+            <dt id="est-subtotal-label">Sessions</dt>
+            <dd id="est-subtotal">-</dd>
+            <dt>Package discount (10%)</dt>
+            <dd id="est-discount">-</dd>
+            <dt>Total</dt>
+            <dd id="est-total">-</dd>
+            <dt id="est-each-label">Each student</dt>
+            <dd id="est-each">-</dd>
+          </dl>
+          <p class="muted">Payments and credits are simulated.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Campus Skills Hub</strong> is a BIT381 student project at Yarmouk University.</p>
+        <p>All providers, prices and reviews are fictional. Forms are simulations: no data is sent.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

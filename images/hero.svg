@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340">
+  <rect width="520" height="340" rx="18" fill="#e0eef0"/>
+  <circle cx="430" cy="70" r="38" fill="#f2b134" fill-opacity="0.35"/>
+  <circle cx="90" cy="60" r="22" fill="#0b5d6b" fill-opacity="0.15"/>
+  <!-- speech bubbles -->
+  <path d="M120 70h110a12 12 0 0 1 12 12v36a12 12 0 0 1-12 12h-58l-20 18v-18h-32a12 12 0 0 1-12-12V82a12 12 0 0 1 12-12z" fill="#ffffff"/>
+  <rect x="128" y="88" width="94" height="8" rx="4" fill="#0b5d6b"/>
+  <rect x="128" y="104" width="62" height="8" rx="4" fill="#9fc3c9"/>
+  <path d="M300 50h96a12 12 0 0 1 12 12v30a12 12 0 0 1-12 12h-24v16l-18-16h-54a12 12 0 0 1-12-12V62a12 12 0 0 1 12-12z" fill="#0b5d6b"/>
+  <rect x="306" y="66" width="80" height="8" rx="4" fill="#ffffff"/>
+  <rect x="306" y="82" width="48" height="8" rx="4" fill="#f2b134"/>
+  <!-- left student -->
+  <circle cx="165" cy="185" r="30" fill="#f0c8a0"/>
+  <path d="M135 178a30 30 0 0 1 60 0c-8-12-20-16-30-16s-22 4-30 16z" fill="#073b45"/>
+  <path d="M110 300c0-46 24-70 55-70s55 24 55 70z" fill="#0b5d6b"/>
+  <!-- right student -->
+  <circle cx="355" cy="185" r="30" fill="#d9a47a"/>
+  <path d="M323 190c-6-40 70-40 64 0 0-18-12-28-32-28s-32 10-32 28z" fill="#5a3a1e"/>
+  <path d="M300 300c0-46 24-70 55-70s55 24 55 70z" fill="#f2b134"/>
+  <!-- table -->
+  <rect x="60" y="282" width="400" height="16" rx="8" fill="#073b45"/>
+  <!-- laptop -->
+  <rect x="218" y="232" width="84" height="50" rx="6" fill="#ffffff" stroke="#073b45" stroke-width="4"/>
+  <rect x="230" y="244" width="40" height="6" rx="3" fill="#0b5d6b"/>
+  <rect x="230" y="256" width="60" height="6" rx="3" fill="#9fc3c9"/>
+  <rect x="230" y="268" width="28" height="6" rx="3" fill="#f2b134"/>
+  <!-- book -->
+  <rect x="96" y="268" width="70" height="14" rx="3" fill="#f2b134"/>
+  <rect x="102" y="256" width="60" height="12" rx="3" fill="#ffffff" stroke="#073b45" stroke-width="2"/>
+</svg>
